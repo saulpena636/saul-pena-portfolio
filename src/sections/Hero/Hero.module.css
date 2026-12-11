@@ -82,6 +82,20 @@
   color: #D7C1C4;
 }
 
-.tdPicture{
-  width: 50%;
+/* Contenedor directo del Canvas */
+.tdPicture {
+  flex: 0 0 50%; /* Fija el ancho exactamente al 50% sin crecer ni encogerse de más */
+  max-width: 50%;
+  min-width: 0;  /* Permite que Flexbox reduzca el contenedor por debajo del tamaño del canvas */
+  height: 400px; /* O la altura que necesites */
+  position: relative;
+  overflow: hidden;
+}
+
+/* Fuerza al wrapper interno de R3F a flotar dentro del contenedor */
+.tdPicture > div {
+  position: absolute !important;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
 }
