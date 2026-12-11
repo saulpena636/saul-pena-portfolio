@@ -141,7 +141,7 @@
     letter-spacing: 0.4px;
 }
 
-.articleToolsContent{
+.articleToolsContent {
     display: flex;
     flex-direction: column;
     gap: 8px;
@@ -171,4 +171,38 @@
     line-height: 16px;
     /* 133.333% */
     letter-spacing: 0.4px;
+}
+
+.articleFooter {
+    width: 100%;
+    display: flex;
+    padding-top: 16px;
+    justify-content: space-between;
+    align-items: center;
+    align-self: stretch;
+
+    border-top: 1px solid var(--outline-variant);
+}
+
+.articleFooter p {
+    display: flex;
+    padding-right: 27.19px;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.articleFooter a {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    width: 82px;
+
+    color: #E8B4B8;
+    font-family: "Commissioner", sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 20px;
+    /* 142.857% */
+    letter-spacing: 0.1px;
 }

@@ -85,8 +85,10 @@ const Stack = () => {
                             </div>
                         </div>
                     </div>
-
-
+                    <div className={styles.articleFooter}>
+                        <p className={styles.articleHeader}>{"Used in: " + actual.used}</p>
+                        <a href="#projects">{"See work"}<i class="fa-solid fa-arrow-down"></i></a>
+                    </div>
                 </article>
             </div>
         </section>
