@@ -1,0 +1,54 @@
+import styles from './Contact.module.css'
+
+const Contact = () => {
+    return (
+        <section id='contact' className={styles.contact}>
+            <div className={styles.tarjetaContacto}>
+                <div className={styles.titulo}>
+                    <p className={styles.subtitle}>GET IN TOUCH</p>
+                    <h2 style={{ "color": "#FDEDF1" }}>Ready to build clean, interactive interfaces with your team.</h2>
+                    <p style={{"color": "#FFD9DF"}}>Available for Frontend & Full-Stack roles in Mexico City or remote.</p>
+                </div>
+                <div className={styles.informacionContacto}>
+                    <a href='mailto:suoerpenniya@gmail.com' className={styles.telefonoEmail}>
+                        <div className={styles.iconosInformacion}>
+                            <i className="fa-solid fa-envelope"></i>
+                            <p>{"suoerpenniya@gmail.com"}</p>
+                        </div>
+                        <i className="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                    <a href='tel:+529531440874' className={styles.telefonoEmail}>
+                        <div className={styles.iconosInformacion}>
+                            <i className="fa-solid fa-phone"></i>
+                            <p>{"+52 953 144 0874"}</p>
+                        </div>
+                        <i className="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                    <a href='https://github.com/saulpena636' target="_blank" rel="noopener noreferrer" className={styles.telefonoEmail}>
+                        <div className={styles.iconosInformacion}>
+                            <i className="fa-brands fa-github"></i>
+                            <p>{"GitHub"}</p>
+                        </div>
+                        <i className="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                    <a href='https://www.linkedin.com/in/saul-david-pena-martinez/' target="_blank" rel="noopener noreferrer" className={styles.telefonoEmail}>
+                        <div className={styles.iconosInformacion}>
+                            <i className="fa-brands fa-linkedin"></i>
+                            <p>{"LinkedIn"}</p>
+                        </div>
+                        <i className="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+            </div>
+            <footer className={styles.footer}>
+                <p>© 2026 Saul David Peña Martinez · Portfolio</p>
+                <a href="#hero" className={styles.fButton}>
+                    <i class="fa-solid fa-arrow-up"></i>
+                    Back to Top
+                </a>
+            </footer>
+        </section>
+    );
+}
+
+export default Contact;

@@ -1,0 +1,86 @@
+:root {
+    --primary: #581d2e;
+    --primary-container: #3b0618;
+    --secondary: #e8b4b8;
+    --secondary-container: #48272a;
+    --tertiary: #81b88a;
+    --surface: #120b0e;
+    --surface-container: #26191e;
+    --outline: #857375;
+    --error: #ff897d;
+    --outline-variant: #3b2d2f;
+    --surface-content-high: #322127;
+    --surface-container-low: #1d1317;
+    --surface-container-lowest: #170f12;
+    --surface-dim: #0c0709;
+    --wine-red: #581d2e;
+}
+
+h1 {
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 64px;
+    color: #FDEDF1;
+}
+
+h2 {
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 40px;
+    color: var(--secondary);
+}
+
+h3 {
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 28px;
+    color: var(--secondary);
+}
+
+h4 {
+    color: #FDEDF1;
+    font-family: 'Commissioner', sans-serif;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 28px;
+    /* 140% */
+}
+
+h5 {
+    color: #FDEDF1;
+    font-family: "Commissioner", sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 24px;
+    /* 150% */
+}
+
+p {
+    font-family: "Commissioner", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 18px;
+    color: #D7C1C4;
+    line-height: 28px;
+    margin: 0;
+}
+
+button {
+    font-family: 'Commissioner', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+a {
+  text-decoration: none;
+  cursor: pointer;
+}

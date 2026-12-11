@@ -1,0 +1,35 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+.fullpage {
+  height: 100vh;
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+  scrollbar-width: none; /* Firefox y navegadores modernos */
+  -ms-overflow-style: none; /* Edge antiguo */
+  scroll-behavior: smooth;
+}
+
+.fullpage::-webkit-scrollbar {
+  display: none; /* Chrome, Safari y Opera */
+}
+
+section {
+  height: 100vh;
+  width: 100%;
+  padding: 48px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}

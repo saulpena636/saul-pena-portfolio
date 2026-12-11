@@ -1,0 +1,142 @@
+.contact {
+    display: flex;
+    padding: 284px 128px;
+    flex-direction: column;
+    align-items: center;
+    align-self: stretch;
+    background-color: var(--surface);
+    gap: 48px;
+}
+
+.tarjetaContacto {
+    width: 100%;
+    display: flex;
+    padding: 48px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 32px;
+    align-self: stretch;
+
+    border-radius: 24px;
+    border: 1px solid rgba(232, 180, 184, 0.30);
+    background: var(--wine-red);
+}
+
+.titulo {
+    display: flex;
+    max-width: 672px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.subtitle {
+    color: var(--secondary);
+    font-family: "Fragment Mono", monospace;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 16px;
+    /* 133.333% */
+    letter-spacing: 0.4px;
+}
+
+.informacionContacto {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    align-self: stretch;
+}
+
+.telefonoEmail {
+    width: 100%;
+    display: flex;
+    padding: 20px;
+    justify-content: space-between;
+    align-items: center;
+
+    border-radius: 16px;
+    border: 1px solid rgba(232, 180, 184, 0.20);
+    background: #3B0618;
+}
+
+.telefonoEmail:hover{
+    border: 1px solid var(--secondary);
+}
+
+.iconosInformacion {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.iconosInformacion i, .telefonoEmail i {
+    color: var(--secondary);
+    display: flex;
+    width: 22px;
+    height: 22px;
+    font-size: 22px;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.iconosInformacion p {
+    color: #FFD9DF;
+    font-family: Commissioner;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 24px;
+    /* 150% */
+}
+
+.footer {
+    display: flex;
+    padding-top: 16px;
+    justify-content: space-between;
+    align-items: center;
+    align-self: stretch;
+
+    border-top: 1px solid var(--outline-variant);
+}
+
+.footer p {
+    color: #d7c1c4;
+    font-family: "Fragment Mono", monospace;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 16px;
+    /* 133.333% */
+    letter-spacing: 0.4px;
+}
+
+.fButton {
+    display: flex;
+    padding: 8px 16px;
+    align-items: center;
+    gap: 8px;
+
+    border-radius: 9999px;
+    border: 1px solid var(--outline-variant);
+    background: var(--surface-container);
+
+    color: var(--secondary);
+    font-family: "Fragment Mono", monospace;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px;
+    /* 133.333% */
+    letter-spacing: 0.4px;
+
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.fButton i {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+    font-size: 16px;
+}

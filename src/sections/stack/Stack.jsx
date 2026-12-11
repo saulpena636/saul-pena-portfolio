@@ -1,0 +1,96 @@
+import styles from './Stack.module.css'
+import { listStack } from '../../data/listStack'
+import StackCard from '../../components/stackCard/StackCard'
+import { useEffect, useState } from 'react';
+import { contentStack } from '../../data/contentStack';
+
+
+const Stack = () => {
+    const opciones = ["All Stack", "Frontend", "Backend & Data", "Mobile & Design"];
+    const [botonC, setBotonC] = useState(opciones[0]);
+    const [seleccionado, setSeleccionado] = useState(0)
+
+    const actual = contentStack.get(seleccionado);
+
+
+    return (
+        <section id='stack' className={styles.stack}>
+            <div className={styles.titles}>
+                <div>
+                    <h2>Frontend craft backed by full-stack fluency</h2>
+                </div>
+                <div className={styles.categorias}>
+                    {
+                        opciones.map((opcion) => (
+                            <button key={opcion} className={botonC === opcion ? styles.botonCategoriaActive : styles.botonCategoria} onClick={() => setBotonC(opcion)}>{opcion}</button>
+                        ))
+                    }
+                </div>
+            </div>
+            <div className={styles.content}>
+                <div className={styles.gridStack}>
+                    {
+                        botonC === opciones[0] ?
+                        listStack.map((lista, index) => (
+                            <div key={index} onClick={() => { setSeleccionado(index) }}>
+                                <StackCard title={lista.id} icon={lista.icon} content={lista.content} porcentaje={lista.porcentaje} indice={index} seleccion={seleccionado} />
+                            </div>
+                        ))
+                        :
+                        listStack.filter((lista) => lista.category.includes(botonC)).map((lista, index) => (
+                            <div key={index} onClick={() => { setSeleccionado(index) }}>
+                                <StackCard title={lista.id} icon={lista.icon} content={lista.content} porcentaje={lista.porcentaje} indice={index} seleccion={seleccionado} />
+                            </div>
+                        ))
+                    }
+                </div>
+
+                <article className={styles.articleStack}>
+                    <div className={styles.articleContent}>
+                        <div className={styles.articleTitle}>
+                            <p className={styles.articleHeader}>{actual.header}</p>
+                            <div className={styles.articlePorcentaje}>{`${actual.porcentaje}%`}</div>
+                        </div>
+                        <div className={styles.articleInfo}>
+                            <h3 style={{ color: "#FDEDF1" }}>{listStack[seleccionado].id}</h3>
+                            <p className={styles.articleInfoP}>{actual.content}</p>
+                        </div>
+                        <>
+                            <div className={styles.articleTitle}>
+                                <p className={styles.articlePorcentajeP}>Applied Proficiency</p>
+                                <p className={styles.articlePorcentajeP}>Production ready</p>
+                            </div>
+                            <div style={{
+                                width: "100%",
+                                height: "8px",
+                                backgroundColor: "#0C0709",
+                                borderRadius: "999px",
+                                border: "1px solid #3B2D2F",
+                                overflow: "hidden",
+                            }}>
+                                <div style={{
+                                    width: `${actual.porcentaje}%`,
+                                    height: "100%",
+                                    backgroundColor: "#E8B4B8",
+                                    transition: "width 0.3s ease",
+                                }}></div>
+                            </div>
+                        </>
+                        <div className={styles.articleToolsContent}>
+                            <p className={styles.articlePorcentajeP}>ECOSYSTEM & TOOLS</p>
+                            <div className={styles.articleTols}>
+                               {actual.tools.map((tool) => (
+                                    <div className={styles.articleTool}>{tool}</div>
+                               ))} 
+                            </div>
+                        </div>
+                    </div>
+
+
+                </article>
+            </div>
+        </section>
+    )
+}
+
+export default Stack;

@@ -1,0 +1,107 @@
+.experience {
+    border-top: 1px solid var(--outline-variant);
+    background: var(--surface-container-lowest);
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.titulos {
+    display: flex;
+    max-width: 672px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.subtitle {
+    color: var(--secondary);
+    font-family: "Fragment Mono", monospace;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 16px;
+    /* 133.333% */
+    letter-spacing: 0.4px;
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    gap: 32px;
+}
+
+.containerExperience {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.contExpericence {
+    border-radius: 16px;
+    border: 1px solid var(--outline-variant);
+    background-color: var(--surface-container);
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+
+    padding: 24px;
+}
+
+.header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.containerONE {
+    width: 100%;
+    padding-top: 12px;
+    border-top: 1px solid var(--outline-variant);
+}
+
+.contCertifications {
+    border-radius: 16px;
+    border: 1px solid var(--outline-variant);
+    background-color: var(--surface-container);
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+
+    padding: 24px;
+}
+
+.certifications {
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.certification {
+    display: flex;
+    height: 30px;
+    padding: 6px 12px;
+
+    border-radius: 9999px;
+    border: 1px solid var(--outline-variant);
+    background-color: var(--surface-content-high);
+}
+
+.subtext, .certifications p{
+    color: #d7c1c4;
+    font-family: "Fragment Mono", monospace;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 16px;
+    /* 133.333% */
+    letter-spacing: 0.4px;
+}

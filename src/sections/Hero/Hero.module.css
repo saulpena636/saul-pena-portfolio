@@ -1,0 +1,87 @@
+.intro{
+  background-color: var(--surface);
+}
+
+.nameAndStack{
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 50%;
+}
+
+.ubi{
+  display: flex;
+  background-color: var(--surface-container);
+  align-items: center;
+  padding: 6px 16px;
+  gap: 8px;
+
+  border: 1px solid var(--outline-variant);
+  border-radius: 999999px;
+}
+
+.ubi p{
+  color: var(--secondary);
+  font-family: 'Fragment Mono', monospace;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.4px;
+}
+
+.ubi i{
+  font-size: 16px;
+  color: var(--secondary);
+}
+
+.botones{
+  margin-top: 16px;
+  display: flex;
+  gap: 16px;
+}
+
+.stackBtn{
+  padding: 12px 24px;
+  background-color: var(--wine-red);
+  border: 1px solid #E8B4B84D;
+  border-radius: 9999px;
+  color: #FFFBFF;
+}
+
+.stackBtn:hover{
+  background-color: var(--primary-container);
+}
+
+.projectBtn{
+  padding: 12px 24px;
+  background-color: var(--surface-container);
+  border: 1px solid var(--outline-variant);
+  border-radius: 9999px;
+  color: var(--secondary);
+}
+
+.projectBtn:hover{
+  background-color: var(--surface-content-high);
+}
+
+.resumenLogros{
+  display: grid;
+  padding-top: 16px;
+  border-top: 1px solid var(--outline-variant);
+  margin-top: 16px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.pLogros{
+  font-family: "Fragment Mono", monospace;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 16px; /* 133.333% */
+  letter-spacing: 0.4px;
+  color: #D7C1C4;
+}
+
+.tdPicture{
+  width: 50%;
+}

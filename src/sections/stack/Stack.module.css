@@ -1,0 +1,174 @@
+.stack {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    background-color: var(--surface-container-lowest);
+}
+
+.titles {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.categorias {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.botonCategoria {
+    display: inline-flex;
+    padding: 8px 16px;
+    align-items: center;
+
+    border-radius: 9999px;
+    border: 1px solid var(--outline-variant);
+    background: var(--surface-container);
+    color: #D7C1C4;
+}
+
+.botonCategoria:hover {
+    border: 1px solid var(--outline);
+}
+
+.botonCategoriaActive {
+    display: inline-flex;
+    padding: 8px 16px;
+    align-items: center;
+
+    border-radius: 9999px;
+    border: 1px solid rgba(232, 180, 184, 0.40);
+    background: var(--wine-red);
+    color: #D7C1C4;
+}
+
+.content {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    gap: 32px;
+}
+
+.gridStack {
+    width: 60%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.articleStack {
+    width: 40%;
+    background-color: var(--surface-container);
+    border-radius: 16px;
+    border: 1px solid var(--outline-variant);
+
+    display: flex;
+    padding: 32px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 35px;
+    align-self: stretch;
+
+}
+
+.articleContent {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.articleTitle {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.articleHeader {
+    color: var(--secondary);
+    font-family: "Fragment Mono";
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px;
+    /* 133.333% */
+    letter-spacing: 0.4px;
+}
+
+.articlePorcentaje {
+    display: flex;
+    padding: 4px 12px;
+    flex-direction: column;
+    align-items: flex-start;
+    border-radius: 9999px;
+    background: var(--wine-red);
+
+    color: #FFFBFF;
+    font-family: "Fragment Mono";
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px;
+    /* 133.333% */
+    letter-spacing: 0.4px;
+}
+
+.articleInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.articleInfoP {
+    color: #D7C1C4;
+    font-family: Commissioner;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px;
+    /* 160% */
+}
+
+.articlePorcentajeP {
+    color: #D7C1C4;
+    font-family: "Fragment Mono";
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px;
+    /* 133.333% */
+    letter-spacing: 0.4px;
+}
+
+.articleToolsContent{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.articleTols {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.articleTool {
+    display: flex;
+    padding: 4px 12px;
+    flex-direction: column;
+    align-items: flex-start;
+    align-self: stretch;
+
+    border-radius: 9999px;
+    background: var(--primary-container);
+
+    color: #FFD9DF;
+    font-family: "Fragment Mono";
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px;
+    /* 133.333% */
+    letter-spacing: 0.4px;
+}
