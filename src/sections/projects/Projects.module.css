@@ -182,3 +182,26 @@
     /* 133.333% */
     letter-spacing: 0.4px;
 }
+
+@media (max-width: 767px) {
+    .projects {
+        padding: 0 16px;
+    }
+
+    .container {
+        flex-direction: column;
+    }
+
+    .options {
+        width: 100%;
+    }
+
+    .articleFocus {
+        flex-direction: column;
+    }
+
+    .articleProject {
+        width: 100%;
+        gap: 20px;
+    }
+}

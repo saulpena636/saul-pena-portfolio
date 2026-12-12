@@ -206,3 +206,23 @@
     /* 142.857% */
     letter-spacing: 0.1px;
 }
+
+@media (max-width: 768px) {
+    .titles {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .content {
+        flex-direction: column;
+    }
+
+    .gridStack {
+        width: 100%;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .articleStack {
+        width: 100%;
+    }
+}

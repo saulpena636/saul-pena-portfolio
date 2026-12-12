@@ -39,14 +39,31 @@ body,
 }
 
 @media (max-width: 1023px) {
+
+  html,
+  body,
+  #root {
+    height: auto;
+  }
+
   .fullpage {
-    height: 100vh;
+    height: auto;
     overflow-y: scroll;
-    scroll-snap-type: y proximity;
+    scroll-snap-type:none ;
     scrollbar-width: none;
     /* Firefox y navegadores modernos */
     -ms-overflow-style: none;
     /* Edge antiguo */
     scroll-behavior: smooth;
+  }
+
+  .fullpage > section {
+    height: auto;
+    padding: 16px;
+    padding-top: 80px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
   }
 }

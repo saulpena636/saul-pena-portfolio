@@ -10,6 +10,7 @@
     background-color: var(--surface);
 
     border-bottom: 1px solid #E8B4B84D;
+    z-index: 100;
 }
 
 .avatar{
@@ -102,4 +103,14 @@
     line-height: 20px;
     /* 142.857% */
     letter-spacing: 0.1px;
+}
+
+@media (max-width: 767px) {
+    .nav {
+        padding: 0 16px;
+    }
+
+    .options {
+        display: none;
+    }
 }

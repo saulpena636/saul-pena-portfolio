@@ -1,4 +1,4 @@
-.intro{
+.intro {
   background-color: var(--surface);
   display: flex;
   justify-content: space-between;
@@ -6,25 +6,26 @@
   padding: 48px;
 }
 
-.nameAndStack{
+.nameAndStack {
   display: flex;
   flex-direction: column;
   gap: 24px;
   width: 50%;
 }
 
-.ubi{
+.ubi {
   display: flex;
   background-color: var(--surface-container);
   align-items: center;
   padding: 6px 16px;
   gap: 8px;
+  width: fit-content;
 
   border: 1px solid var(--outline-variant);
   border-radius: 999999px;
 }
 
-.ubi p{
+.ubi p {
   color: var(--secondary);
   font-family: 'Fragment Mono', monospace;
   font-weight: 500;
@@ -33,18 +34,18 @@
   letter-spacing: 0.4px;
 }
 
-.ubi i{
+.ubi i {
   font-size: 16px;
   color: var(--secondary);
 }
 
-.botones{
+.botones {
   margin-top: 16px;
   display: flex;
   gap: 16px;
 }
 
-.stackBtn{
+.stackBtn {
   padding: 12px 24px;
   background-color: var(--wine-red);
   border: 1px solid #E8B4B84D;
@@ -52,11 +53,11 @@
   color: #FFFBFF;
 }
 
-.stackBtn:hover{
+.stackBtn:hover {
   background-color: var(--primary-container);
 }
 
-.projectBtn{
+.projectBtn {
   padding: 12px 24px;
   background-color: var(--surface-container);
   border: 1px solid var(--outline-variant);
@@ -64,11 +65,11 @@
   color: var(--secondary);
 }
 
-.projectBtn:hover{
+.projectBtn:hover {
   background-color: var(--surface-content-high);
 }
 
-.resumenLogros{
+.resumenLogros {
   display: grid;
   padding-top: 16px;
   border-top: 1px solid var(--outline-variant);
@@ -77,29 +78,62 @@
   gap: 16px;
 }
 
-.pLogros{
+.pLogros {
   font-family: "Fragment Mono", monospace;
   font-weight: 400;
   font-size: 12px;
-  line-height: 16px; /* 133.333% */
+  line-height: 16px;
+  /* 133.333% */
   letter-spacing: 0.4px;
   color: #D7C1C4;
 }
 
 /* Contenedor directo del Canvas */
 .tdPicture {
-  flex: 0 0 50%; /* Fija el ancho exactamente al 50% sin crecer ni encogerse de más */
+  flex: 0 0 50%;
+  /* Fija el ancho exactamente al 50% sin crecer ni encogerse de más */
   max-width: 50%;
-  min-width: 0;  /* Permite que Flexbox reduzca el contenedor por debajo del tamaño del canvas */
-  height: 400px; /* O la altura que necesites */
+  min-width: 0;
+  /* Permite que Flexbox reduzca el contenedor por debajo del tamaño del canvas */
+  height: 400px;
+  /* O la altura que necesites */
   position: relative;
   overflow: hidden;
 }
 
 /* Fuerza al wrapper interno de R3F a flotar dentro del contenedor */
-.tdPicture > div {
+.tdPicture>div {
   position: absolute !important;
   inset: 0;
   width: 100% !important;
   height: 100% !important;
+}
+
+@media (max-width: 1023px) {
+  .intro {
+    background-color: var(--surface);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 48px;
+  }
+
+  .nameAndStack {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+  }
+
+
+  /* Contenedor directo del Canvas */
+  .tdPicture {
+    flex: none;
+    width: 100%;
+    max-width: 100%;
+    height: auto;          /* Libera la altura fija de 400px de escritorio */
+    min-height: 0;         /* Evita restricciones mínimas previas */
+    aspect-ratio: 16 / 9;
+  }
 }

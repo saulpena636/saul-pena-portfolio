@@ -140,3 +140,26 @@
     flex-shrink: 0;
     font-size: 16px;
 }
+
+@media (max-width: 767px) {
+    .contact {
+        padding: 80px 16px;
+    }
+
+    .tarjetaContacto {
+        padding: 24px;
+    }
+
+    .informacionContacto {
+        grid-template-columns: 1fr;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .footer p {
+        order: 2;
+    }
+}

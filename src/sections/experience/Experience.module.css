@@ -56,6 +56,7 @@
     width: 100%;
     display: flex;
     justify-content: space-between;
+    flex-wrap: wrap;
     align-items: center;
 }
 
@@ -104,4 +105,15 @@
     line-height: 16px;
     /* 133.333% */
     letter-spacing: 0.4px;
+}
+
+@media (max-width: 767px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .containerExperience {
+        width: 100%;
+        padding: 20px;
+    }
 }
