@@ -3,13 +3,13 @@ import styles from './Contact.module.css'
 const Contact = () => {
     return (
         <section id='contact' className={styles.contact}>
-            <div className={styles.tarjetaContacto}>
-                <div className={styles.titulo}>
+            <article className={styles.tarjetaContacto}>
+                <header className={styles.titulo}>
                     <p className={styles.subtitle}>GET IN TOUCH</p>
                     <h2 style={{ "color": "#FDEDF1" }}>Ready to build clean, interactive interfaces with your team.</h2>
                     <p style={{"color": "#FFD9DF"}}>Available for Frontend & Full-Stack roles in Mexico City or remote.</p>
-                </div>
-                <div className={styles.informacionContacto}>
+                </header>
+                <address className={styles.informacionContacto}>
                     <a href='mailto:suoerpenniya@gmail.com' className={styles.telefonoEmail}>
                         <div className={styles.iconosInformacion}>
                             <i className="fa-solid fa-envelope"></i>
@@ -38,8 +38,8 @@ const Contact = () => {
                         </div>
                         <i className="fa-solid fa-arrow-up-right-from-square"></i>
                     </a>
-                </div>
-            </div>
+                </address>
+            </article>
             <footer className={styles.footer}>
                 <p>© 2026 Saul David Peña Martinez · Portfolio</p>
                 <a href="#hero" className={styles.fButton}>

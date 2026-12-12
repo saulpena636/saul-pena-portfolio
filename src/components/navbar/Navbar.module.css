@@ -71,3 +71,35 @@
     color: var(--secondary);
     cursor: pointer;
 }
+
+.langBtn {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    padding: 8px 16px;
+    border-radius: 999px;
+    background-color: var(--wine-red);
+    border: 1px solid #E8B4B84D;
+    color: #FFF8FF;
+    
+}
+
+.langBtn:hover {
+    border: 1px solid var(--secondary);
+    cursor: pointer;
+}
+
+.langBtn i {
+    font-size: 16px;
+}
+
+.langBtn span {
+    margin: 0;
+    font-family: 'Commissioner', sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 20px;
+    /* 142.857% */
+    letter-spacing: 0.1px;
+}

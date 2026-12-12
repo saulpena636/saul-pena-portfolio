@@ -1,13 +1,13 @@
 export const experienceList = [
     {
         "title":"Predictive Attrition Dashboard",
-        "subtitle": "React.js - Javascript - SDUI - Plotly",
+        "subtitle": "React.js - JavaScript - SDUI - Plotly",
         "header": "SERVER-DRIVEN UI - DATA VISUALIZATION",
         "contentTitle": "Predictive Dashboard for Student Attrition",
-        "Content": "Atchitected a Server-Driven UI (SDUI) component in React and Javascript that centralizes rendering logic and styling whitin backend JSON payloads using Plotly, aiming for a 10% reduction in student dropout rates.",
+        "Content": "Architected a Server-Driven UI (SDUI) component in React and JavaScript that centralizes rendering logic and styling within backend JSON payloads using Plotly, aiming for a 10% reduction in student dropout rates.",
         "focus": "Dynamic JSON-driven UI & Figma-to-React",
         "outcome": "Real-time insights for university admins",
-        "tools": ["React", "Javascript", "Vite", "Plotly", "Figma"]
+        "tools": ["React", "JavaScript", "Vite", "Plotly", "Figma"]
     },
     {
         "title":"Rocky App - Finance Manager",
@@ -15,7 +15,7 @@ export const experienceList = [
         "header": "WEB & MOBILE FINTECH - FULL-STACK",
         "contentTitle": "Rocky App - Personal Finance Manager",
         "Content": "Developed a unified personal finance experience across React.js web and Flutter mobile clients connected to a Python FastAPI backend with time-filtered financial charts.",
-        "focus": "React.js web wiews & Flutter cross-platform",
+        "focus": "React.js web views & Flutter cross-platform",
         "outcome": "Unified Android, iOS & web experience",
         "tools": ["React.js", "Flutter", "Dart", "FastAPI", "Python"]
     },

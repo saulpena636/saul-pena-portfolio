@@ -8,21 +8,21 @@ export const contentStack = new Map ([
     }],
     [1, {
         "header": "FRONTEND - FRAMEWORK",
-        "content":"Built differents pages including E-commerce",
+        "content":"Built different pages including E-commerce",
         "porcentaje":85,
         "tools": ["HTML5", "CSS3", "RxJS", "RxJS"],
-        "used": "Enterprice Web Modules"
+        "used": "Enterprise Web Modules"
     }],
     [2, {
         "header": "FRONTEND - LANGUAGE",
-        "content":"Type-safe frontend contracts for JSON-driven UI payloads, component props, and mainainable client state",
+        "content":"Type-safe frontend contracts for JSON-driven UI payloads, component props, and maintainable client state",
         "porcentaje":92,
         "tools": ["Strict Types", "Interfaces", "ES2023", "Vite"],
         "used": "Predictive Attrition Dashboard"
     }],
     [3, {
         "header": "BACKEND",
-        "content":"RESTful API design, JSON payload orchestation",
+        "content":"RESTful API design, JSON payload orchestration",
         "porcentaje":85,
         "tools": ["Express.js", "REST APIs", "JSON", "Middleware"],
         "used": "API & Web Services"
@@ -43,14 +43,14 @@ export const contentStack = new Map ([
     }],
     [6, {
         "header": "MOBILE",
-        "content":"Unified Android/iOS inerfaces for Rocky App and Virtual Store App",
+        "content":"Unified Android/iOS interfaces for Rocky App and Virtual Store App",
         "porcentaje":80,
         "tools": ["Dart", "Android", "iOS", "Provider"],
         "used": "Rocky App, Virtual Store"
     }],
     [7, {
         "header": "DATA",
-        "content":"RESTful API design, JSON payload orchestation",
+        "content":"RESTful API design, JSON payload orchestration",
         "porcentaje":80,
         "tools": ["MySQL", "PostgreSQL", "MongoDB", "SQL"],
         "used": "Rocky App, UsaLab QR"

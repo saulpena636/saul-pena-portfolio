@@ -49,7 +49,7 @@ export const listStack = [
             "porcentaje": 80
         },
         {
-            "id": "SQL & MongoBD",
+            "id": "SQL & MongoDB",
             "category": "Backend & Data",
             "icon": "fa-solid fa-database",
             "content": "DATA - STORAGE",

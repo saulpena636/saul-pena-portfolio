@@ -15,51 +15,51 @@ const Stack = () => {
 
     return (
         <section id='stack' className={styles.stack}>
-            <div className={styles.titles}>
+            <header className={styles.titles}>
                 <div>
                     <h2>Frontend craft backed by full-stack fluency</h2>
                 </div>
-                <div className={styles.categorias}>
+                <nav className={styles.categorias}>
                     {
                         opciones.map((opcion) => (
                             <button key={opcion} className={botonC === opcion ? styles.botonCategoriaActive : styles.botonCategoria} onClick={() => setBotonC(opcion)}>{opcion}</button>
                         ))
                     }
-                </div>
-            </div>
-            <div className={styles.content}>
-                <div className={styles.gridStack}>
+                </nav>
+            </header>
+            <section className={styles.content}>
+                <section className={styles.gridStack}>
                     {
                         botonC === opciones[0] ?
                         listStack.map((lista, index) => (
-                            <div key={index} onClick={() => { setSeleccionado(index) }}>
+                            <article key={index} onClick={() => { setSeleccionado(index) }}>
                                 <StackCard title={lista.id} icon={lista.icon} content={lista.content} porcentaje={lista.porcentaje} indice={index} seleccion={seleccionado} />
-                            </div>
+                            </article>
                         ))
                         :
                         listStack.filter((lista) => lista.category.includes(botonC)).map((lista, index) => (
-                            <div key={index} onClick={() => { setSeleccionado(index) }}>
+                            <article key={index} onClick={() => { setSeleccionado(index) }}>
                                 <StackCard title={lista.id} icon={lista.icon} content={lista.content} porcentaje={lista.porcentaje} indice={index} seleccion={seleccionado} />
-                            </div>
+                            </article>
                         ))
                     }
-                </div>
+                </section>
 
                 <article className={styles.articleStack}>
-                    <div className={styles.articleContent}>
-                        <div className={styles.articleTitle}>
+                    <section className={styles.articleContent}>
+                        <header className={styles.articleTitle}>
                             <p className={styles.articleHeader}>{actual.header}</p>
-                            <div className={styles.articlePorcentaje}>{`${actual.porcentaje}%`}</div>
-                        </div>
-                        <div className={styles.articleInfo}>
+                            <output className={styles.articlePorcentaje}>{`${actual.porcentaje}%`}</output>
+                        </header>
+                        <section className={styles.articleInfo}>
                             <h3 style={{ color: "#FDEDF1" }}>{listStack[seleccionado].id}</h3>
                             <p className={styles.articleInfoP}>{actual.content}</p>
-                        </div>
+                        </section>
                         <>
-                            <div className={styles.articleTitle}>
+                            <header className={styles.articleTitle}>
                                 <p className={styles.articlePorcentajeP}>Applied Proficiency</p>
                                 <p className={styles.articlePorcentajeP}>Production ready</p>
-                            </div>
+                            </header>
                             <div style={{
                                 width: "100%",
                                 height: "8px",
@@ -76,21 +76,21 @@ const Stack = () => {
                                 }}></div>
                             </div>
                         </>
-                        <div className={styles.articleToolsContent}>
+                        <section className={styles.articleToolsContent}>
                             <p className={styles.articlePorcentajeP}>ECOSYSTEM & TOOLS</p>
                             <div className={styles.articleTols}>
                                {actual.tools.map((tool) => (
-                                    <div className={styles.articleTool}>{tool}</div>
+                                    <span className={styles.articleTool}>{tool}</span>
                                ))} 
                             </div>
-                        </div>
-                    </div>
-                    <div className={styles.articleFooter}>
+                        </section>
+                    </section>
+                    <footer className={styles.articleFooter}>
                         <p className={styles.articleHeader}>{"Used in: " + actual.used}</p>
                         <a href="#projects">{"See work"}<i class="fa-solid fa-arrow-down"></i></a>
-                    </div>
+                    </footer>
                 </article>
-            </div>
+            </section>
         </section>
     )
 }

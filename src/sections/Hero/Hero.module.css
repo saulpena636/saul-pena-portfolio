@@ -1,5 +1,9 @@
 .intro{
   background-color: var(--surface);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 48px;
 }
 
 .nameAndStack{

@@ -26,7 +26,7 @@ body,
   /* Chrome, Safari y Opera */
 }
 
-section {
+.fullpage > section {
   height: 100vh;
   width: 100%;
   padding: 48px;
@@ -34,7 +34,6 @@ section {
   box-sizing: border-box;
   display: flex;
   justify-content: center;
-  align-items: center;
   scroll-snap-align: start;
   scroll-snap-stop: always;
 }

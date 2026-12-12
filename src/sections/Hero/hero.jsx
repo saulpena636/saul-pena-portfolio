@@ -37,19 +37,17 @@ function EscenaBlender({ url }) {
 }
 
 const Hero = () => {
-  const { scene } = useGLTF("/public/models/celular1.glb");
-
   return (
     <section id='hero' className={styles.intro}>
-      <div className={styles.nameAndStack}>
-        <div className={styles.ubi}>
+      <article className={styles.nameAndStack}>
+        <address className={styles.ubi}>
           <i className="fa-solid fa-location-dot"></i>
           <p>Huajuapan de León, MX · Open to CDMX</p>
-        </div>
-        <div className={styles.titulo}>
+        </address>
+        <header className={styles.titulo}>
           <h1>Saul David Peña Martinez</h1>
           <h3>Full-Stack Developer - Frontend Craft</h3>
-        </div>
+        </header>
         <p>Computer Engineering graduate (May 2026) building responsive, user-
           centered web applications with React, Angular, TypeScript, and
           Node.js. Bilingual in Spanish and English.</p>
@@ -83,8 +81,8 @@ const Hero = () => {
             </p>
           </div>
         </div>
-      </div>
-      <div className={styles.tdPicture}>
+      </article>
+      <figure className={styles.tdPicture}>
         <Canvas
           resize={{ scroll: false, debounce: { scroll: 50, resize: 50 } }}
           shadows
@@ -100,10 +98,10 @@ const Hero = () => {
 
           <Suspense fallback={null}>
             {/* Cambia la ruta por la ubicación de tu archivo .glb */}
-            <EscenaBlender url="/public/models/celular1.glb" />
+            <EscenaBlender url="/models/celular1.glb" />
           </Suspense>
         </Canvas>
-      </div>
+      </figure>
     </section>
   )
 }

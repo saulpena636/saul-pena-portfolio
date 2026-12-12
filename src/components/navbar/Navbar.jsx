@@ -4,7 +4,7 @@ const Navbar  = () => {
     return (
         <nav className={styles.nav}>
             <div className={styles.profile}>
-                <div className={styles.avatar}>SP</div>
+                <span className={styles.avatar}>SP</span>
                 <p className={styles.name}>Saul Peña</p>
             </div>
             <ul className={styles.options}>
@@ -14,6 +14,10 @@ const Navbar  = () => {
                 <li><a href='#experience' className={styles.option}>Experience</a></li>
                 <li><a href='#contact' className={styles.option}>Contact</a></li>
             </ul>
+            <button className={styles.langBtn}>
+                <i className="fa-solid fa-language"></i>
+                <span>ESPAÑOL</span>
+            </button>
         </nav>
     )
 }
