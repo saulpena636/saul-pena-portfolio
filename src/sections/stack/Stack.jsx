@@ -10,7 +10,7 @@ const Stack = () => {
     const [botonC, setBotonC] = useState(opciones[0]);
     const [seleccionado, setSeleccionado] = useState(0)
 
-    const actual = contentStack.get(seleccionado);
+    const actual = contentStack[seleccionado];
 
 
     return (

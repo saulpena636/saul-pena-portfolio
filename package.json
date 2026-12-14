@@ -13,8 +13,11 @@
     "@fortawesome/free-brands-svg-icons": "^7.3.1",
     "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "^9.8.2",
+    "i18next": "^27.2.12",
+    "i18next-browser-languagedetector": "^8.3.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
+    "react-i18next": "^18.0.3",
     "three": "^0.187.0"
   },
   "devDependencies": {

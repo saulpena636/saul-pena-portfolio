@@ -195,7 +195,7 @@
     display: flex;
     align-items: center;
     gap: 6px;
-    width: 82px;
+    white-space: nowrap;
 
     color: #E8B4B8;
     font-family: "Commissioner", sans-serif;
