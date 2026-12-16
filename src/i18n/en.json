@@ -1,0 +1,51 @@
+{
+    "navbar":{
+        "intro": "Intro",
+        "stack": "Stack",
+        "projects": "Projects",
+        "experience": "Experience",
+        "contact": "Contact"
+    },
+    "hero": {
+        "location": "Huajuapan de León, MX - Available in Mexico City",
+        "subtitle": "Full Stack Developer - Frontend Focus",
+        "description": "Computer Engineering graduate (May 2026) creating responsive, user-focused web applications with React, Angular, TypeScript and Node.js. Bilingual in Spanish and English.",
+        "explore": "Explore Tech Stack",
+        "projects": "View Projects",
+        "cv": "Download CV",
+        "footerProjects": "Projects",
+        "footerLanguage": "Native and B2"
+    },
+    "stack": {
+        "header": "INTERACTIVE SKILLS MATRIX",
+        "title": "Frontend craftsmanship with full-stack expertise",
+        "btnStack": "Full Stack",
+        "btnFrontend": "Frontend",
+        "btnBackend": "Backend and Data",
+        "btnMobile": "Mobile and Design"
+        
+    },
+    "projects": {
+        "header": "SELECTED WORK",
+        "title": "Explore My Projects",
+        
+
+        "focus": "FOCUS",
+        "impact": "IMPACT"
+    },
+    "experience": {
+        "header": "EXPERIENCE",
+        "title": "Experience, Education and Achievements",
+        "experienceTitle": "Web Development Intern",
+        "experienceDescription": "Developed a QR-based attendance system with PHP/MySQL, built the UsaLab website with Laravel and deployed the Faculty Development website",
+        "hackathonTitle": "La Salle Code Challenge 2025 - 3rd Place",
+        "hackathonDescription": "Collaborated with a team of 5 people to create a vehicle license plate recognition application during a hackathon. Our project earned third place in the competition.",
+        "educationTitle": "B.Eng. in Computer Engineering",
+        "certificacionesTitle": "Certifications"
+    },
+    "contact": {
+        "header": "CONTACT",
+        "title": "Ready to build clean, interactive interfaces with your team",
+        "description": "Available for frontend and full-stack roles in Mexico City or remotely."
+    }
+}

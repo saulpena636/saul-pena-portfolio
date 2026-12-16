@@ -1,37 +1,37 @@
 import styles from './Experience.module.css'
+import { useTranslation } from 'react-i18next';
 
 const Experience = () => {
+    const { t } = useTranslation();
     return (
         <section id='experience' className={styles.experience}>
             <header className={styles.titulos}>
-                <p className={styles.subtitle}>BACKGROUND</p>
-                <h2 style={{"color": "#FDEDF1"}}>Experience, Education & Recognition</h2>
+                <p className={styles.subtitle}>{t('experience.header')}</p>
+                <h2 style={{"color": "#FDEDF1"}}>{t('experience.title')}</h2>
             </header>
             <section className={styles.container}>
                 <section className={styles.containerExperience}>
                     <article className={styles.contExpericence}>
                         <header className={styles.header}>
-                            <h4>Software Developer Intern</h4>
+                            <h4>{t('experience.experienceTitle')}</h4>
                             <p className={styles.subtitle}>Sep 2025 - Mar 2026</p>
                         </header>
                         <p className={styles.subtext}>UsaLab Laboratorio de Usabilidad · Huajuapan de León, MX</p>
-                        <p style={{"fontSize": "15px", "lineHeight": "24px"}}>Engineered a QR-based event attendance system in PHP/MySQL, deployed
-                            the UsaLab website in Laravel, and led UI accessibility reviews with designers.</p>
+                        <p style={{"fontSize": "15px", "lineHeight": "24px"}}>{t('experience.experienceDescription')}</p>
                     </article>
                     <article className={styles.contExpericence}>
                         <header className={styles.header}>
-                            <h4>La Salle Code Challenge - 3rd Place</h4>
+                            <h4>{t('experience.hackathonTitle')}</h4>
                             <p className={styles.subtitle}>May 2025</p>
                         </header>
                         <p className={styles.subtext}>Universidad La Salle Oaxaca</p>
-                        <p style={{"fontSize": "15px", "lineHeight": "24px"}}>Collaborated in a 5-person team to build a vehicle license plate recognition
-                            application under hackathon constraints.</p>
+                        <p style={{"fontSize": "15px", "lineHeight": "24px"}}>{t('experience.hackathonDescription')}</p>
                     </article>
                 </section>
                 <section className={styles.containerExperience}>
                     <article className={styles.contExpericence}>
                         <header className={styles.header}>
-                            <h4>B.S. in Computer Engineering</h4>
+                            <h4>{t('experience.educationTitle')}</h4>
                             <p className={styles.subtitle}>Oct 2021 - May 2026</p>
                         </header>
                         <p className={styles.subtext}>{"Universidad Tecnológica de la Mixteca (UTM)"}</p>
@@ -43,7 +43,7 @@ const Experience = () => {
                         </section>
                     </article>
                     <section className={styles.contCertifications}>
-                        <h4>Certifications</h4>
+                        <h4>{t('experience.certificacionesTitle')}</h4>
                         <div className={styles.certifications}>
                             <p className={styles.certification}>Scrum SFPC</p>
                             <p className={styles.certification}>Google Cloud Foundations</p>

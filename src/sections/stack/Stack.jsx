@@ -3,9 +3,11 @@ import { listStack } from '../../data/listStack'
 import StackCard from '../../components/stackCard/StackCard'
 import { useEffect, useState } from 'react';
 import { contentStack } from '../../data/contentStack';
+import { useTranslation } from 'react-i18next';
 
 
 const Stack = () => {
+    const { t } = useTranslation();
     const opciones = ["All Stack", "Frontend", "Backend & Data", "Mobile & Design"];
     const [botonC, setBotonC] = useState(opciones[0]);
     const [seleccionado, setSeleccionado] = useState(0)
@@ -17,7 +19,7 @@ const Stack = () => {
         <section id='stack' className={styles.stack}>
             <header className={styles.titles}>
                 <div>
-                    <h2>Frontend craft backed by full-stack fluency</h2>
+                    <h2>{t('stack.title')}</h2>
                 </div>
                 <nav className={styles.categorias}>
                     {

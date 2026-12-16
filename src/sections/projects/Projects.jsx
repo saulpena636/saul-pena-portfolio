@@ -1,16 +1,18 @@
 import { useState } from 'react';
 import { experienceList } from '../../data/experienceList';
 import styles from './Projects.module.css'
+import { useTranslation } from 'react-i18next';
 
 const Projects = () => {
+    const { t } = useTranslation();
     const [selected, setSelected] = useState(0)
     const projectSelected = experienceList[selected];
 
     return (
         <section id='projects' className={styles.projects}>
             <header className={styles.titulo}>
-                <p className={styles.subtitle}>SELECTED WORK</p>
-                <h2 style={{ "color": "#FDEDF1" }}>Interactive systems & real-world shipping</h2>
+                <p className={styles.subtitle}>{t('projects.header')}</p>
+                <h2 style={{ "color": "#FDEDF1" }}>{t('projects.title')}</h2>
             </header>
             <section className={styles.container}>
                 <nav className={styles.options}>
@@ -35,11 +37,11 @@ const Projects = () => {
                         <p>{projectSelected.Content}</p>
                         <section className={styles.articleFocus}>
                             <section className={styles.focus}>
-                                <p className={styles.focusTitle}>FOCUS</p>
+                                <p className={styles.focusTitle}>{t('projects.focus')}</p>
                                 <p className={styles.focusContent}>{projectSelected.focus}</p>
                             </section>
                             <section className={styles.focus}>
-                                <p className={styles.focusTitle}>OUTCOME</p>
+                                <p className={styles.focusTitle}>{t('projects.impact')}</p>
                                 <p className={styles.focusContent}>{projectSelected.outcome}</p>
                             </section>
                         </section>

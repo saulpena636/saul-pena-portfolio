@@ -1,0 +1,51 @@
+{
+    "navbar":{
+        "intro": "Inicio",
+        "stack": "Stack",
+        "projects": "Proyectos",
+        "experience": "Experiencia",
+        "contact": "Contacto"
+    },
+    "hero": {
+        "location": "Huajuapan de León, MX - Disponible en CDMX",
+        "subtitle": "Desarrollador Full Stack - Enfoque Frontend",
+        "description": "Egresado de Ingeniería en Computacion (mayo 2026) crando aplicaciones web responsivas centradas en el usuario con React, Angular, Typescript y Node.js. Bilingue español e inglés.",
+        "explore": "Exploar Tech Stack",
+        "projects": "Ver Proyectos",
+        "cv": "Descargar CV",
+        "footerProjects": "Proyectos",
+        "footerLanguage": "Nativo y B2"
+    },
+    "stack": {
+        "header": "MATRIZ INTERACTIVA DE HABILIDADES",
+        "title": "Artesanía frontend con un dominio Full Stack",
+        "btnStack": "Todo el stack",
+        "btnFrontend": "Frontend",
+        "btnBackend": "Backend y Datos",
+        "btnMobile": "Móvil y Diseño"
+        
+    },
+    "projects": {
+        "header": "TRABAJO SELECCIONADO",
+        "title": "Explora mis proyectos",
+        
+
+        "focus": "ENFOQUE",
+        "impact": "IMPACTO"
+    },
+    "experience": {
+        "header": "EXPERIENCIA",
+        "title": "Experiencia, Educación y Logros",
+        "experienceTitle": "Practicante de Desarrollo Web",
+        "experienceDescription": "Desarrollé un sistema de asistencias por QR en PHP/MySQL, desarrollé el sitio de UsaLab en Laravel y desplegué el sitio de Actualización docente",
+        "hackathonTitle": "La Salle Code Challenge 2025 - 3er lugar",
+        "hackathonDescription": "Colaboré en un equipo de 5 personas para crear una aplicacion de reconocimiento de placas vehiculares en formato hackathon. Nuestro proyecto fue reconocido con el tercer lugar en la competencia.",
+        "educationTitle": "Ing. en Computación",
+        "certificacionesTitle": "Certificaciones"
+    },
+    "contact": {
+        "header": "CONTACTO",
+        "title": "Listo para construir interfaces limpias e interactivas con tu equipo",
+        "description": "Disponible para roles Frontend y Full Stack en Ciudad de México o en remoto."
+    }
+}

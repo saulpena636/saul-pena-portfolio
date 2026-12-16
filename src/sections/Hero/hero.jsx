@@ -3,6 +3,9 @@ import styles from './Hero.module.css'
 import React, { Suspense, useEffect, useRef } from "react";
 import { useGLTF, useAnimations } from "@react-three/drei";
 import * as THREE from 'three';
+import { useTranslation } from 'react-i18next';
+
+
 
 function EscenaBlender({ url }) {
   const { scene, animations, cameras } = useGLTF(url);
@@ -37,27 +40,26 @@ function EscenaBlender({ url }) {
 }
 
 const Hero = () => {
+  const { t } = useTranslation();
   return (
     <section id='hero' className={styles.intro}>
       <article className={styles.nameAndStack}>
         <address className={styles.ubi}>
           <i className="fa-solid fa-location-dot"></i>
-          <p>Huajuapan de León, MX · Open to CDMX</p>
+          <p>{t('hero.location')}</p>
         </address>
         <header className={styles.titulo}>
           <h1>Saul David Peña Martinez</h1>
-          <h3>Full-Stack Developer - Frontend Craft</h3>
+          <h3>{t('hero.subtitle')}</h3>
         </header>
-        <p>Computer Engineering graduate (May 2026) building responsive, user-
-          centered web applications with React, Angular, TypeScript, and
-          Node.js. Bilingual in Spanish and English.</p>
+        <p>{t('hero.description')}</p>
 
         <div className={styles.botones}>
           <button className={styles.stackBtn}>
-            Explore Tech Stack
+            {t('hero.explore')}
           </button>
           <button className={styles.projectBtn}>
-            View Projects
+            {t('hero.projects')}
           </button>
         </div>
 
@@ -65,7 +67,7 @@ const Hero = () => {
           <div>
             <h3>7+</h3>
             <p className={styles.pLogros}>
-              Shipped Projects
+              {t('hero.footerProjects')}
             </p>
           </div>
           <div>
@@ -77,7 +79,7 @@ const Hero = () => {
           <div>
             <h3>ES / EN</h3>
             <p className={styles.pLogros}>
-              Native & B2
+              {t('hero.footerLanguage')}
             </p>
           </div>
         </div>

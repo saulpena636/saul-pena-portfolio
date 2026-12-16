@@ -1,13 +1,15 @@
 import styles from './Contact.module.css'
+import { useTranslation } from 'react-i18next';
 
 const Contact = () => {
+    const { t } = useTranslation();
     return (
         <section id='contact' className={styles.contact}>
             <article className={styles.tarjetaContacto}>
                 <header className={styles.titulo}>
-                    <p className={styles.subtitle}>GET IN TOUCH</p>
-                    <h2 style={{ "color": "#FDEDF1" }}>Ready to build clean, interactive interfaces with your team.</h2>
-                    <p style={{"color": "#FFD9DF"}}>Available for Frontend & Full-Stack roles in Mexico City or remote.</p>
+                    <p className={styles.subtitle}>{t('contact.header')}</p>
+                    <h2 style={{ "color": "#FDEDF1" }}>{t('contact.title')}</h2>
+                    <p style={{"color": "#FFD9DF"}}>{t('contact.description')}</p>
                 </header>
                 <address className={styles.informacionContacto}>
                     <a href='mailto:suoerpenniya@gmail.com' className={styles.telefonoEmail}>
