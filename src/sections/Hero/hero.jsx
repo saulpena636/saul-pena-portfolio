@@ -44,7 +44,7 @@ const Hero = () => {
   const currentLang = i18n.language.startsWith('en') ? 'en' : 'es';
   const abrirPdf = () => {
     window.open(
-      currentLang === "en" ? "/documento.pdf" : "/documento-es.pdf",
+      currentLang === "en" ? "/Saul_Pena_FullStack_Dev.pdf" : "/Saul_Pena_FullStack_Dev(Esp).pdf",
       "_blank",
       "noopener,noreferrer"
     );
