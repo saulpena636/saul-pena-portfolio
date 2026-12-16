@@ -48,7 +48,7 @@ export const contentStack = [
         "tools": ["Dart", "Android", "iOS", "Provider"],
         "used": "Rocky App, Virtual Store"
     },
-    ,{
+    {
         "header": "DATA",
         "content":"RESTful API design, JSON payload orchestration",
         "porcentaje":80,
