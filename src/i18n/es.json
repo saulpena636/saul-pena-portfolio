@@ -19,11 +19,10 @@
     "stack": {
         "header": "MATRIZ INTERACTIVA DE HABILIDADES",
         "title": "Artesanía frontend con un dominio Full Stack",
-        "btnStack": "Todo el stack",
-        "btnFrontend": "Frontend",
-        "btnBackend": "Backend y Datos",
-        "btnMobile": "Móvil y Diseño"
-        
+        "appliedProficiency": "Capacidad aplicada",
+        "tools": "ECOSISTEMA Y HERRAMIENTAS",
+        "used": "Usado en ",
+        "seeWork": "Ver proyectos"
     },
     "projects": {
         "header": "TRABAJO SELECCIONADO",

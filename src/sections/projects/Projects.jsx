@@ -4,9 +4,11 @@ import styles from './Projects.module.css'
 import { useTranslation } from 'react-i18next';
 
 const Projects = () => {
-    const { t } = useTranslation();
+    const { t, i18n } = useTranslation();
     const [selected, setSelected] = useState(0)
-    const projectSelected = experienceList[selected];
+
+    const currentLang = i18n.language.startsWith('en') ? 'en' : 'es';
+    const projectSelected = experienceList[currentLang][selected];
 
     return (
         <section id='projects' className={styles.projects}>
@@ -17,7 +19,7 @@ const Projects = () => {
             <section className={styles.container}>
                 <nav className={styles.options}>
                     {
-                        experienceList.map((lista, index) => (
+                        experienceList[currentLang].map((lista, index) => (
                             <article key={index} className={selected === index ? styles.optionActive : styles.option} onClick={() => setSelected(index)}>
                                 <header className={styles.titulos}>
                                     <h5>{lista.title}</h5>

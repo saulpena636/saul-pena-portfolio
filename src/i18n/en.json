@@ -19,11 +19,10 @@
     "stack": {
         "header": "INTERACTIVE SKILLS MATRIX",
         "title": "Frontend craftsmanship with full-stack expertise",
-        "btnStack": "Full Stack",
-        "btnFrontend": "Frontend",
-        "btnBackend": "Backend and Data",
-        "btnMobile": "Mobile and Design"
-        
+        "appliedProficiency": "Applied Proficiency",
+        "tools": "ECOSYSTEM & TOOLS",
+        "used": "Used in ",
+        "seeWork": "See work"
     },
     "projects": {
         "header": "SELECTED WORK",

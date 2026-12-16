@@ -7,12 +7,14 @@ import { useTranslation } from 'react-i18next';
 
 
 const Stack = () => {
-    const { t } = useTranslation();
-    const opciones = ["All Stack", "Frontend", "Backend & Data", "Mobile & Design"];
-    const [botonC, setBotonC] = useState(opciones[0]);
+    const { t, i18n } = useTranslation();
+    const opciones = [["All Stack", "Todo el Stack"], ["Frontend", "Frontend"], ["Backend & Data", "Backend y Datos"], ["Mobile & Design", "Movil y diseño"]];
+    const [botonC, setBotonC] = useState(opciones[0][0]);
     const [seleccionado, setSeleccionado] = useState(0)
 
-    const actual = contentStack[seleccionado];
+
+    const currentLang = i18n.language.startsWith('en') ? 'en' : 'es';
+    const actual = contentStack[currentLang][seleccionado];
 
 
     return (
@@ -24,7 +26,7 @@ const Stack = () => {
                 <nav className={styles.categorias}>
                     {
                         opciones.map((opcion) => (
-                            <button key={opcion} className={botonC === opcion ? styles.botonCategoriaActive : styles.botonCategoria} onClick={() => setBotonC(opcion)}>{opcion}</button>
+                            <button key={opcion[0]} className={botonC === opcion[0] ? styles.botonCategoriaActive : styles.botonCategoria} onClick={() => setBotonC(opcion[0])}>{currentLang === 'en' ? opcion[0] : opcion[1]}</button>
                         ))
                     }
                 </nav>
@@ -32,18 +34,18 @@ const Stack = () => {
             <section className={styles.content}>
                 <section className={styles.gridStack}>
                     {
-                        botonC === opciones[0] ?
-                        listStack.map((lista, index) => (
-                            <article key={index} onClick={() => { setSeleccionado(index) }}>
-                                <StackCard title={lista.id} icon={lista.icon} content={lista.content} porcentaje={lista.porcentaje} indice={index} seleccion={seleccionado} />
-                            </article>
-                        ))
-                        :
-                        listStack.filter((lista) => lista.category.includes(botonC)).map((lista, index) => (
-                            <article key={index} onClick={() => { setSeleccionado(index) }}>
-                                <StackCard title={lista.id} icon={lista.icon} content={lista.content} porcentaje={lista.porcentaje} indice={index} seleccion={seleccionado} />
-                            </article>
-                        ))
+                        botonC === opciones[0][0] ?
+                            listStack[currentLang].map((lista, index) => (
+                                <article key={index} onClick={() => { setSeleccionado(index) }}>
+                                    <StackCard title={lista.id} icon={lista.icon} content={lista.content} porcentaje={lista.porcentaje} indice={index} seleccion={seleccionado} />
+                                </article>
+                            ))
+                            :
+                            listStack[currentLang].filter((lista) => lista.category.includes(botonC)).map((lista, index) => (
+                                <article key={index} onClick={() => { setSeleccionado(index) }}>
+                                    <StackCard title={lista.id} icon={lista.icon} content={lista.content} porcentaje={lista.porcentaje} indice={index} seleccion={seleccionado} />
+                                </article>
+                            ))
                     }
                 </section>
 
@@ -54,13 +56,13 @@ const Stack = () => {
                             <output className={styles.articlePorcentaje}>{`${actual.porcentaje}%`}</output>
                         </header>
                         <section className={styles.articleInfo}>
-                            <h3 style={{ color: "#FDEDF1" }}>{listStack[seleccionado].id}</h3>
+                            <h3 style={{ color: "#FDEDF1" }}>{listStack[currentLang][seleccionado].id}</h3>
                             <p className={styles.articleInfoP}>{actual.content}</p>
                         </section>
                         <>
                             <header className={styles.articleTitle}>
-                                <p className={styles.articlePorcentajeP}>Applied Proficiency</p>
-                                <p className={styles.articlePorcentajeP}>Production ready</p>
+                                <p className={styles.articlePorcentajeP}>{t("stack.appliedProficiency")}</p>
+                                <p className={styles.articlePorcentajeP}>{actual.appliedProficiency}</p>
                             </header>
                             <div style={{
                                 width: "100%",
@@ -79,17 +81,17 @@ const Stack = () => {
                             </div>
                         </>
                         <section className={styles.articleToolsContent}>
-                            <p className={styles.articlePorcentajeP}>ECOSYSTEM & TOOLS</p>
+                            <p className={styles.articlePorcentajeP}>{t("stack.tools")}</p>
                             <div className={styles.articleTols}>
-                               {actual.tools.map((tool) => (
+                                {actual.tools.map((tool) => (
                                     <span className={styles.articleTool}>{tool}</span>
-                               ))} 
+                                ))}
                             </div>
                         </section>
                     </section>
                     <footer className={styles.articleFooter}>
-                        <p className={styles.articleHeader}>{"Used in: " + actual.used}</p>
-                        <a href="#projects">{"See work"}<i class="fa-solid fa-arrow-down"></i></a>
+                        <p className={styles.articleHeader}>{t("stack.used")} {actual.used}</p>
+                        <a href="#projects">{t("stack.seeWork")}<i class="fa-solid fa-arrow-down"></i></a>
                     </footer>
                 </article>
             </section>
