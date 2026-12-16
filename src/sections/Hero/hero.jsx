@@ -48,7 +48,7 @@ const Hero = () => {
       "_blank",
       "noopener,noreferrer"
     );
-    
+
   };
   
   return (
@@ -65,12 +65,12 @@ const Hero = () => {
         <p>{t('hero.description')}</p>
 
         <div className={styles.botones}>
-          <button className={styles.stackBtn}>
+          <a href="#stack" className={styles.stackBtn}>
             {t('hero.explore')}
-          </button>
-          <button className={styles.projectBtn}>
+          </a>
+          <a href="#projects" className={styles.projectBtn}>
             {t('hero.projects')}
-          </button>
+          </a>
           <button className={styles.projectBtn} onClick={abrirPdf}>
             <i className="fa-solid fa-download"></i>
             {t('hero.cv')}
