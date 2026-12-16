@@ -1,13 +1,16 @@
 import styles from './Navbar.module.css'
 import { useTranslation } from 'react-i18next';
 
-const Navbar  = () => {
+const Navbar = () => {
     const { t, i18n } = useTranslation();
     
+    const isSpanish = i18n.language?.startsWith('es');
+
     const toggleLanguage = () => {
-        const newLanguage = i18n.language === 'es' ? 'en' : 'es';
+        const newLanguage = isSpanish ? 'en' : 'es';
         i18n.changeLanguage(newLanguage);
-    }
+    };
+
     return (
         <nav className={styles.nav}>
             <div className={styles.profile}>
@@ -23,10 +26,10 @@ const Navbar  = () => {
             </ul>
             <button className={styles.langBtn} onClick={toggleLanguage}>
                 <i className="fa-solid fa-language"></i>
-                <span>{i18n.language.startsWith('es') ? 'ENGLISH' : 'ESPAÑOL'}</span>
+                <span>{isSpanish ? 'ENGLISH' : 'ESPAÑOL'}</span>
             </button>
         </nav>
-    )
-}
+    );
+};
 
 export default Navbar;

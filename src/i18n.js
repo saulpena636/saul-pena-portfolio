@@ -13,7 +13,9 @@ i18n
       es: { translation: esTranslation },
       en: { translation: enTranslation },
     },
-    fallbackLng: 'es', // Idioma por defecto si no detecta ninguno
+    fallbackLng: 'en', // Idioma por defecto si no detecta ninguno
+    supportedLngs: ['es', 'en'],
+    load: 'languageOnly',
     interpolation: {
       escapeValue: false, // React ya protege contra XSS
     },
