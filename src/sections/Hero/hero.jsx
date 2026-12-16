@@ -40,7 +40,16 @@ function EscenaBlender({ url }) {
 }
 
 const Hero = () => {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const currentLang = i18n.language.startsWith('en') ? 'en' : 'es';
+  const abrirPdf = () => {
+    window.open(
+      currentLang === "en" ? "/documento.pdf" : "/documento-es.pdf",
+      "_blank",
+      "noopener,noreferrer"
+    );
+  };
+  
   return (
     <section id='hero' className={styles.intro}>
       <article className={styles.nameAndStack}>
@@ -60,6 +69,10 @@ const Hero = () => {
           </button>
           <button className={styles.projectBtn}>
             {t('hero.projects')}
+          </button>
+          <button className={styles.projectBtn} onClick={abrirPdf}>
+            <i className="fa-solid fa-download"></i>
+            {t('hero.cv')}
           </button>
         </div>
 
