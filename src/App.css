@@ -29,7 +29,7 @@ body,
 .fullpage > section {
   height: 100vh;
   width: 100%;
-  padding: 48px;
+  padding: 4%;
   padding-top: 112px;
   box-sizing: border-box;
   display: flex;
