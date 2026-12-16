@@ -48,6 +48,7 @@ const Hero = () => {
       "_blank",
       "noopener,noreferrer"
     );
+    
   };
   
   return (
